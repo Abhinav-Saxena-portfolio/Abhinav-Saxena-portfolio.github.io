@@ -1,8 +1,10 @@
 ---
-title: How Long Do AI Patents Take to Get Granted?
+title: The Outer Space Troll Problem for Patent Law
 date: 2026-12-25
-tags: Patents, Data
-excerpt: Comparing USPTO file-to-grant times for AI patents against other technology fields.
+tags: Patents, Legal, Opinion
+category: Legal Analysis
+image: img/legal/space.jpg
+excerpt: Analyzing the Outer Space Troll Problem for Patent Law.
 ---
 
 AI patents took longer than most fields to get granted.

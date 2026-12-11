@@ -29,26 +29,33 @@ a{
 }
 .site-header {
     background: white;
-    border-bottom: 2px solid var(--accent);
-    position: sticky;
-    top: 0;
 }
 
-.header-inner {
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    height: 72px;
+.masthead {
+    text-align: center;
+    padding: 24px 24px 16px;
+    border-bottom: 1px solid #d1d5db;
 }
 
 .logo {
-    font-size: 1.5rem;
-    font-weight: 700;
+    font-size: 1.8rem;
     color: var(--primary);
 }
 
-.main-nav a {
-    margin-left: 28px;
+.tagline {
+    margin: 6px 0 0;
+    font-size: 0.85rem;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: #6b7280;
+}
+
+.main-nav {
+    display: flex;
+    justify-content: center;
+    gap: 24px;
+    padding-top: 14px;
+    padding-bottom: 14px;
 }
 
 .main-nav a:hover {

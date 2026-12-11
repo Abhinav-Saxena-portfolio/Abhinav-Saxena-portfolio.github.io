@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Legal Ledger</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/home.css">
+</head>
+<body>
+    <header class="site-header">
+        <div class="container masthead">
+            <a href="index.html" class="logo">The Legal Ledger</a>
+            <p class="tagline">Intellectual Property &middot; Technology &middot; Data</p>
+        </div>
+        <nav class="container main-nav">
+            <a href="index.html">Home</a>
+            <a href="data/index.html">Data Analysis</a>
+            <a href="legal/index.html">Legal Analysis</a>
+            <a href="about.html">About</a>
+        </nav>
+    </header>
+
+
+    <section class="hero">
+        <div class="container">
+         <p class="eyebrow">Independent Research &amp; Analysis</p>
+         <h1>Understanding intellectual property in a changing world.</h1>
+         <p>Exploring patent law and technological innovation through legal research and quantitative analysis.</p>
+        </div>
+    </section>
+
+    <main class="container">
+        <div class="section-header">
+            <h2>Featured Analysis</h2>
+            <span class="section-date">{{latest_month}}</span>
+        </div>
+        <div class="featured-grid">
+            {{featured}}
+        </div>
+        <div class="section-header">
+            <h2>Explore Our Research</h2>
+        </div>
+        <div class="explore-grid">
+            <a href="data/index.html" class="explore-box">
+                <span class="explore-icon">&#128200;</span>
+                <h3>Data Analysis</h3>
+                <p>Statistics, trends and interactive visualizations.</p>
+            </a>
+        </div>
+        <a href="legal/index.html" class="explore-box">
+            <span class="explore-icon">&#9878;</span>
+            <h3>Legal Analysis</h3>
+            <p>Case law, patent doctrine and legal developments.</p>
+        </a>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container">
+            <p>&copy; 2026 The Legal Ledger. Not legal advice.</p>
+        </div>
+    </footer>
+
+</body>
+</html>
