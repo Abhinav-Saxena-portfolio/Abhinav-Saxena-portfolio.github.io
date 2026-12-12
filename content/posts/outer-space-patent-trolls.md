@@ -1,7 +1,7 @@
 ---
 title: The Outer Space Troll Problem for Patent Law
 date: 2026-12-20
-tags: Patents, Space Law
+tags: Patent Law, Intellectual Property, Space Law
 category: Legal Analysis
 author: Abhinav Saxena
 image: img/legal/space.jpg

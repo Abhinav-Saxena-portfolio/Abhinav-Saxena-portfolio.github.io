@@ -30,8 +30,18 @@
     <main class="container">
         <section class="search-page">
             <h1>Search</h1>
-            <input type="search" name="" id="search-input" placeholder="Search posts by title, tag or keyword...">
-            <div id="search-results"></div>
+            <input type="search" id="search-input" placeholder="Search posts by title, tag or keyword..." autofocus>
+            <div class="search-layout">
+                <aside class="filters">
+                    <h2>Filter by</h2>
+                    <div id="category-filters"></div>
+                </aside>
+                <div class="search-main">
+                    <div id="active-filters" class="active-filters"></div>
+                    <p id="result-count" class="result-count"></p>
+                    <div id="search-results"></div>
+                </div>
+            </div>
         </section>
     </main>
 
