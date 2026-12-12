@@ -161,7 +161,7 @@ def build_section(posts, category, folder, description, template, per_page):
 
         cards = ""
         for post in page_posts:
-            cards += build_card(post, prefix="../")
+            cards += build_list_card(post, prefix="../")
         if cards == "":
             cards = '<p class="empty">No posts yet. Check back soon.</p>'
         else:
