@@ -9,22 +9,30 @@
 </head>
 <body>
 
-    <header class="site-header">
-        <div class="container header-inner">
+    <header class="masthead">
+        <div class="container">
             <a href="../index.html" class="logo">The Legal Ledger</a>
-            <nav class="main-nav">
-                <a href="../data/index.html">Data Analysis</a>
-                <a href="../legal/index.html">Legal Analysis</a>
-                <a href="../about.html">About</a>
-            </nav>
+            <p class="tagline">Intellectual Property &middot; Technology &middot; Data</p>
         </div>
+        <nav class="container main-nav">
+            <a href="../index.html">Home</a>
+            <a href="../data/index.html">Data Analysis</a>
+            <a href="../legal/index.html">Legal Analysis</a>
+            <a href="../about.html">About</a>
+        </nav>
     </header>
 
     <main class="container">
         <article class="post">
+            <p class="post-kicker"><span class="kicker-label">{{category}}</span> | <span class="kicker-label">{{tag}}</span> | {{date}}</p>
             <h1>{{title}}</h1>
-            <p class="post-date">{{date}}</p>
-            {{content}}
+            <p class="post-author">{{author}}</p>
+            <hr class="post-rule">
+                {{hero_image}}
+            <p class="post-subtitle">{{excerpt}}</p>
+            <div class="post-body">
+                {{content}}
+            </div>
         </article>
     </main>
 

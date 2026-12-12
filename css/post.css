@@ -1,0 +1,167 @@
+.post {
+    max-width: 720px;
+    margin: 0 auto;
+    padding: 48px 0 64px;
+    font-size: 1.1rem;
+    line-height: 1.75;
+}
+
+.post h1 {
+    font-size: 2.4rem;
+    line-height: 1.2;
+    margin: 0 0 8px;
+}
+
+.post-date {
+    color: #6b7280;
+    font-size: 0.95rem;
+    margin: 0 0 32px;
+    padding-bottom: 24px;
+    border-bottom: 1px solid #e5e7eb;
+}
+
+.post h2 {
+    font-size: 1.6rem;
+    margin: 48px 0 12px;
+}
+
+.post h3 {
+    font-size: 1.25rem;
+    margin: 32px 0 8px;
+}
+
+.post p,
+.post ul,
+.post ol {
+    margin: 0 0 20px;
+}
+
+.post li {
+    margin-bottom: 6px;
+}
+
+.post a {
+    color: var(--accent);
+    text-decoration: underline;
+}
+
+.post blockquote {
+    margin: 24px 0;
+    padding: 4px 20px;
+    border-left: 4px solid var(--accent);
+    color: #4b5563;
+    font-style: italic;
+}
+
+.post img {
+    display: block;
+    margin: 32px auto;
+    border-radius: 6px;
+}
+
+.post table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 24px 0;
+    font-size: 0.95rem;
+}
+
+.post th,
+.post td {
+    padding: 10px 12px;
+    border-bottom: 1px solid #e5e7eb;
+    text-align: left;
+}
+
+.post th {
+    background: #f3f4f6;
+    font-weight: 600;
+}
+.post-kicker {
+    margin: 0 0 8px;
+    font-size: 0.95rem;
+    color: #6b7280;
+}
+
+.kicker-label {
+    color: var(--accent);
+}
+
+.post h1 {
+    font-family: Georgia, "Times New Roman", serif;
+}
+
+.post-author {
+    margin: 0;
+    font-family: Georgia, "Times New Roman", serif;
+    font-weight: 700;
+}
+
+.post-rule {
+    border: none;
+    border-top: 1px solid #d1d5db;
+    margin: 24px 0;
+}
+
+.post .post-hero {
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    object-fit: cover;
+    margin: 0 0 20px;
+    border-radius: 0;
+}
+
+.post-subtitle {
+    margin: 0 0 32px;
+    font-family: Georgia, "Times New Roman", serif;
+    font-style: italic;
+    font-size: 1.25rem;
+    color: #6b7280;
+}
+
+.post-body {
+    font-family: Georgia, "Times New Roman", serif;
+}
+
+.footnotes {
+    margin-top: 48px;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 0.9rem;
+}
+
+.footnotes summary {
+    cursor: pointer;
+    padding: 12px 16px;
+    border: 3px double #d1d5db;
+    font-weight: 700;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    color: var(--primary);
+}
+
+.footnotes ol {
+    margin-top: 20px;
+    padding-left: 24px;
+}
+
+.footnotes li {
+    margin-bottom: 12px;
+    padding-left: 10px;
+    border-left: 2px dotted #d1d5db;
+}
+
+@media (max-width: 600px) {
+    .post {
+        padding: 24px 0 40px;
+        font-size: 1rem;
+    }
+
+    .post h1 {
+        font-size: 1.8rem;
+    }
+
+    .post table {
+        display: block;
+        overflow-x: auto;
+    }
+}

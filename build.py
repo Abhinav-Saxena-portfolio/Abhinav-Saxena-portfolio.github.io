@@ -24,15 +24,35 @@ def set_date(iso_text):
     return f"{d.strftime('%B')} {d.day}, {d.year}"
 
 def build_page(post,template):
-    html_body=markdown.markdown(post["body"],extensions=["tables"])
-    page = template.replace("{{title}}",post["title"])
-    page = page.replace("{{date}}",set_date(post["date"]))
-    page=page.replace("{{content}}",html_body)
-    out_file = output_dir/f"{post['slug']}.html"
-    out_file.write_text(page,encoding="utf-8")
+    html_body = markdown.markdown(post["body"], extensions=["tables", "footnotes"])
+    if '<div class="footnote">' in html_body:
+        html_body = html_body.replace(
+            '<div class="footnote">\n<hr />',
+            '<details class="footnotes" open>\n<summary>Footnotes</summary>'
+        )
+        before, after = html_body.rsplit("</div>", 1)
+        html_body = before + "</details>" + after
+
+    if "image" in post:
+        hero_image = f'<img class="post-hero" src="../{post["image"]}" alt="{post["title"]}">'
+    else:
+        hero_image = ""
+
+    first_tag = post["tags"][0] if post["tags"] else ""
+
+    page = template.replace("{{title}}", post["title"])
+    page = page.replace("{{date}}", short_date(post["date"]))
+    page = page.replace("{{category}}", post.get("category", ""))
+    page = page.replace("{{tag}}", first_tag)
+    page = page.replace("{{author}}", post.get("author", ""))
+    page = page.replace("{{excerpt}}", post["excerpt"])
+    page = page.replace("{{hero_image}}", hero_image)
+    page = page.replace("{{content}}", html_body)
+
+    out_file = output_dir / f"{post['slug']}.html"
+    out_file.write_text(page, encoding="utf-8")
     print(f"Built {out_file}")
-output_dir.mkdir(exist_ok=True)
-post_template = (template_dir / "posts.html").read_text(encoding="utf-8")
+
 
 def page_filename(number):
     if number == 1:
@@ -109,10 +129,6 @@ def build_pagination(current, total):
 
     return f'<nav class="pagination">{links}</nav>'
 
-for path in content_dir.glob("*.md"):
-    post = read_posts(path)
-    build_page(post, post_template)
-
 def read_time(post):
     words = len(post["body"].split())
     return max(1, math.ceil(words / 200))
@@ -183,3 +199,7 @@ build_home(all_posts, index_template)
 section_template = (template_dir / "section.html").read_text(encoding="utf-8")
 build_section(all_posts, "Data Analysis", "data", "Statistics, trends and interactive visualizations.", section_template, per_page=10)
 build_section(all_posts, "Legal Analysis", "legal", "Case law, patent doctrine and legal developments.", section_template, per_page=10)
+output_dir.mkdir(exist_ok=True)
+post_template = (template_dir / "posts.html").read_text(encoding="utf-8")
+for post in all_posts:
+    build_page(post, post_template)
