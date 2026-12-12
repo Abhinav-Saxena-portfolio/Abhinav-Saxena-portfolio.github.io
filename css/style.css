@@ -71,3 +71,23 @@ a{
 main {
     flex: 1;
 }
+@media (max-width: 600px) {
+    .container {
+        padding: 0 16px;
+    }
+
+    .logo {
+        font-size: 1.4rem;
+    }
+
+    .tagline {
+        font-size: 0.7rem;
+        letter-spacing: 0.05em;
+    }
+
+    .main-nav {
+        flex-wrap: wrap;
+        gap: 8px 16px;
+        font-size: 0.9rem;
+    }
+}
