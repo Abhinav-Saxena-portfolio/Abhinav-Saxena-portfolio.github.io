@@ -58,6 +58,10 @@ a{
     padding-bottom: 14px;
 }
 
+.main-nav a {
+    white-space: nowrap;
+}
+
 .main-nav a:hover {
     color: var(--accent);
 }
@@ -71,6 +75,12 @@ a{
 main {
     flex: 1;
 }
+
+img {
+    max-width: 100%;
+    height: auto;
+}
+
 @media (max-width: 600px) {
     .container {
         padding: 0 16px;
