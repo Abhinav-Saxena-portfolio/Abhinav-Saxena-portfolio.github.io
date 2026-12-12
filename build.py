@@ -2,6 +2,9 @@ from pathlib import Path
 from datetime import date
 import math 
 import markdown
+import json
+import re
+import html
 content_dir = Path("content/posts")
 template_dir = Path("templates")
 output_dir = Path("posts")
@@ -192,6 +195,29 @@ def build_section(posts, category, folder, description, template, per_page):
         out_file.write_text(page, encoding="utf-8")
         print(f"Built {out_file}")
 
+def plain_text(markdown_text):
+    page_html = markdown.markdown(markdown_text, extensions=["tables", "footnotes"])
+    text = re.sub(r"<[^>]+>", " ", page_html)
+    text = html.unescape(text)
+    return " ".join(text.split())
+
+def build_search_index(posts):
+    entries = []
+    for post in posts:
+        entries.append({
+            "title": post["title"],
+            "url": f"posts/{post['slug']}.html",
+            "category": post.get("category", ""),
+            "tags": post["tags"],
+            "excerpt": post["excerpt"],
+            "date": short_date(post["date"]),
+            "image": post.get("image", ""),
+            "text": plain_text(post["body"]),
+        })
+
+    Path("search.json").write_text(json.dumps(entries, indent=2), encoding="utf-8")
+    print("Built search.json")
+
 all_posts = [read_posts(path) for path in content_dir.glob("*.md")]
 all_posts.sort(key=lambda post: post["date"], reverse=True)
 index_template = (template_dir / "index.html").read_text(encoding="utf-8")
@@ -199,6 +225,7 @@ build_home(all_posts, index_template)
 section_template = (template_dir / "section.html").read_text(encoding="utf-8")
 build_section(all_posts, "Data Analysis", "data", "Statistics, trends and interactive visualizations.", section_template, per_page=10)
 build_section(all_posts, "Legal Analysis", "legal", "Case law, patent doctrine and legal developments.", section_template, per_page=10)
+build_search_index(all_posts)
 output_dir.mkdir(exist_ok=True)
 post_template = (template_dir / "posts.html").read_text(encoding="utf-8")
 for post in all_posts:
