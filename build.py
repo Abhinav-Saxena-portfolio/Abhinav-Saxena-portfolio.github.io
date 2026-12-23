@@ -228,5 +228,7 @@ build_section(all_posts, "Legal Analysis", "legal", "Case law, patent doctrine a
 build_search_index(all_posts)
 output_dir.mkdir(exist_ok=True)
 post_template = (template_dir / "posts.html").read_text(encoding="utf-8")
+for old_file in output_dir.glob("*.html"):
+    old_file.unlink()
 for post in all_posts:
     build_page(post, post_template)
