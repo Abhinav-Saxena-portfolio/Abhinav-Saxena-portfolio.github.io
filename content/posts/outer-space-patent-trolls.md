@@ -17,7 +17,11 @@ This article challenges the prevailing interpretation of the foreign-registratio
 
 ## I. The Territorial Limitations of Patent Protection in Outer Space
 
-explain current patnet protection regime 
+In order to understand how national patent laws apply to outer space activities it is neccessary to have an understanding of the two relevant bodies of law those being patent law and space law. To start, I will provide a brief background of patent law in the context of America and then provide the principles of space law that governs the relevant areas a court would call upon to address patent infringment in outer space. 
+
+Patent law first found its start in Renassiance Italy in 1474 with the Venitian Republic officialy passing the first patent law which provided protection for new innovation in exchange for discolsure to the government, the goal of this law was to inspire a surge of innovation.[^6] That spirit would later find itself in the U.S. constitution and evantually lead to the passage of The Patent Act of 1790 which finally brought a national regime of patent protections for innovation to the United States. [^7] [^8] As patent law evolved courts were made to address many questions one of them being the territorial nature of patent law. The landmark Supreme Court case *Brown v. Duchesne* (1857) recgonized the territoriality principle by holding that American patent protections generally do not extend beyond the terrioriality boundaries of the United States. [^9] In order to enforce a patent internationally, an applicant has two paths they can take. They can either file directly in a national or regional office under the Paris Convention, or file under the Patent Cooperation Treaty ("PCT") which claims priority under the Paris Convention but still requires filing in the relevant office. [^10]
+
+Current space law largely traces its roots to developments at the height of the Cold War, where nations were interested in regulating national activity providing little coverage of private sector activity. 
 Section 105 provides that any invention "made, used or sold in outer space on a space object or component thereof under the jurisdiction or control of the United States shall be considered to be made, used or sold within the United States."[^3] [^2]
 
 ## II. Alternative Grounds for Patent Infringement Liability
@@ -38,3 +42,8 @@ Placeholder conclusion paragraph.
 [^3]: 35 U.S.C. § 105(a).
 [^4]: Brian Smallshaw, Solving a Patent Infringement Loophole for Objects in Outer Space: A Novel Interpretation of 35 U.S.C. § 105, 93 Geo. Wash. L. Rev. 910, 921–22 (2025)
 [^5]: 35 U.S.C. § 271(a), (g).
+[^6]: The History of Patents, Wɪʟsᴏɴ Gᴜɴɴ, https://www.wilsongunn.com/history/history_patents.html (last visited Dec. 24, 2026).
+[^7]: U.S. Const. art. I, § 8, cl. 8.
+[^8]: Howard J. Bromberg, Patent Law, U.S., History of, in Gʀᴇᴀᴛ Lɪᴠᴇs ꜰʀᴏᴍ Hɪsᴛᴏʀʏ: Iɴᴠᴇɴᴛᴏʀs & Iɴᴠᴇɴᴛɪᴏɴs 1219–21 (Alvin K. Benson ed., 2009).
+[^9]: Brown v. Duchesne, 60 U.S. (19 How.) 183, 195 (1857).
+[^10]: Path to a Patent, Part VI – Pursuing Patent Protection Abroad, U.S. Pᴀᴛ. & Tʀᴀᴅᴇᴍᴀʀᴋ Oғғ. (June 17, 2026), https://www.uspto.gov/learning-and-resources/uspto-videos/path-patent-part-vi-pursuing-patent-protection-abroad
