@@ -1,6 +1,6 @@
 ---
 title: Patent Protection Beyond Earth: Addressing the Jurisdictional Gaps in 35 U.S.C. § 105
-date: 2027-1-1
+date: 2027-01-01
 tags: Patent Law, Intellectual Property, Space Law
 category: Legal Analysis
 author: Abhinav Saxena
@@ -31,7 +31,7 @@ Although the foreign registration exception limits the territorial reach of § 1
 
 ## II. Alternative Grounds for Patent Infringement Liability
 
-A definitive interpretation of § 105 remains difficult given the scarcity of judicial precedent addressing its exceptions. Conventional interpretation of the foreign-registration exception suggests that activities conducted aboard foreign-registered space objects may fall outside the territorial reach of American patent law.[^18] Consequently, much of the existing scholarship has focused on addressing this loophole through legislative amendments or the development of international agreements. This approach, however, overlooks the possibility that existing statutory provisions may provide alternative grounds for enforcing patent liability. 
+A definitive interpretation of § 105 remains difficult given the scarcity of judicial precedent addressing its exceptions. Conventional interpretation of the foreign registration exception suggests that activities conducted aboard foreign-registered space objects may fall outside the territorial reach of American patent law.[^18] Consequently, much of the existing scholarship has focused on addressing this loophole through legislative amendments or the development of international agreements. This approach, however, overlooks the possibility that existing statutory provisions may provide alternative grounds for enforcing patent liability. 
 
 An alternative interpretation, advanced by Smallshaw, treats the foreign registration exception as a limitation on the applicability of § 105 rather than as a categorical exemption from American patent infringement liability.[^19] Under this interpretation, foreign registration does not necessarily preclude a finding of infringement under other provisions of American patent law.
 
@@ -43,17 +43,17 @@ In *NTP, Inc. v. Research in Motion, Ltd.*, the Federal Circuit examined whether
 
 Smallshaw extends this reasoning to foreign-registered satellites, arguing that infringement liability may arise where control and beneficial use of a patented system occur within the United States.[^23] Although this interpretation provides a potential avenue for protecting patented systems operating in outer space, the distinction established in NTP between system and method claims presents an additional challenge for protecting patented manufacturing processes conducted entirely in outer space.
 
-Much of the earlier scholarship concerning the foreign-registration exception focused on technologies whose commercial operation occurs in outer space. Ro et al., for example, expressly limited their analysis to patented technologies used in outer space whose claims did not cover terrestrial operations.[^24] However, the emergence of commercial microgravity manufacturing introduces a different question: whether products manufactured through patented processes in outer space can be commercially exploited within the United States without incurring infringement liability.
+Much of the earlier scholarship concerning the foreign-registration exception focused on technologies whose commercial operation occurs in outer space. Ro et al., for example, expressly limited their analysis to patented technologies used in outer space whose claims did not cover terrestrial operations.[^24] However, the emergence of commercial microgravity manufacturing introduces a different question: whether products manufactured through patented processes in outer space can be utilized commercially within the United States without infringing on American patents.
 
 Section 271(g) provides a potential answer to this question. The provision establishes infringement liability for the unauthorized importation into the United States, or the unauthorized sale, offer for sale, or use within the United States, of a product manufactured through a process patented in the United States during the term of that patent.[^25]
 
 The distinction between the unauthorized use of a patented process abroad and subsequent domestic commercial activities was further clarified by the Federal Circuit in *Syngenta Crop Protection, LLC v. Willowood, LLC.* The court recognized that infringement liability under § 271(g) is not predicated upon establishing direct infringement of the patented process itself, but rather upon specified domestic activities involving the resulting product.[^26]
 
-Returning to the semiconductor manufacturing hypothetical introduced in Section I, a commercial enterprise may conduct a patented manufacturing process aboard a foreign-registered spacecraft without triggering the statutory extension of American patent law under § 105. However, should the enterprise subsequently import the resulting semiconductors into the United States, it may independently incur infringement liability under § 271(g).
+Returning to the semiconductor manufacturing hypothetical introduced in Section I, a commercial enterprise may conduct a patented manufacturing process aboard a foreign registered spacecraft without triggering the statutory extension of American patent law under § 105. However, should the enterprise subsequently import the resulting semiconductors into the United States, it may incur infringement liability under § 271(g).
 
 The potential for applying process patent protections to products returned from outer space has also been recognized in recent commentary.[^27] This approach warrants further consideration because it does not depend upon extending American jurisdiction over foreign-registered spacecraft. Instead, it relies upon the existing territorial authority of the United States to regulate commercial activities occurring within its borders.
 
-One significant obstacle to pursuing infringement liability under § 271(g), however, is establishing that the accused product was manufactured through the patented process. This difficulty may be particularly pronounced in the context of outer space, where patent holders may have limited access to manufacturing facilities and information concerning their operations.
+One significant obstacle to pursuing infringement liability under § 271(g), however, is establishing that the accused product was manufactured through the patented process. This difficulty may be particularly apparent in the context of outer space, where patent holders may have limited access to manufacturing facilities and information concerning their operations.
 
 Nevertheless, 35 U.S.C. § 295 provides a potential mechanism for addressing this evidentiary difficulty. Where a court finds a substantial likelihood that a product was manufactured through a patented process and that the patent holder has made reasonable but unsuccessful efforts to identify the process actually used, the burden shifts to the opposing party to establish that the product was not manufactured through the patented process.[^28]
 
@@ -69,23 +69,32 @@ limits still exist + what future writing needs to focus on
 Placeholder conclusion paragraph.
 
 
-[^1]: In Space Production Applications (InSPA), The Benefits of Semiconductor Manufacturing in Low Earth Orbit (LEO) for Terrestrial Use, NASA (Nov. 9, 2023), https://www.nasa.gov/general/the-benefits-of-semiconductor-manufacturing-in-low-earth-orbit-leo-for-terrestrial-use/.
-[^2]: Client Alert: Low Orbit Patent Protection: Cautions and Considerations for Commercialized Microgravity, Qᴜɪɴɴ Eᴍᴀɴᴜᴇʟ (Oct. 4, 2023), https://www.quinnemanuel.com/the-firm/publications/low-orbit-patent-protection-cautions-and-considerations-for-commercialized-microgravity/.
+[^1]: In Space Production Applications (InSPA), *The Benefits of Semiconductor Manufacturing in Low Earth Orbit (LEO) for Terrestrial Use*, NASA (Nov. 9, 2023), https://www.nasa.gov/general/the-benefits-of-semiconductor-manufacturing-in-low-earth-orbit-leo-for-terrestrial-use/.
+[^2]: *Client Alert: Low Orbit Patent Protection: Cautions and Considerations for Commercialized Microgravity*, Qᴜɪɴɴ Eᴍᴀɴᴜᴇʟ (Oct. 4, 2023), https://www.quinnemanuel.com/the-firm/publications/low-orbit-patent-protection-cautions-and-considerations-for-commercialized-microgravity/.
 [^3]: 35 U.S.C. § 105(a).
-[^4]: Brian Smallshaw, Solving a Patent Infringement Loophole for Objects in Outer Space: A Novel Interpretation of 35 U.S.C. § 105, 93 Geo. Wash. L. Rev. 910, 921–22 (2025)
+[^4]: Brian Smallshaw, *Solving a Patent Infringement Loophole for Objects in Outer Space: A Novel Interpretation of 35 U.S.C. § 105*, 93 Geo. Wash. L. Rev. 910, 921–22 (2025).
 [^5]: 35 U.S.C. § 271(a), (g).
-[^6]: The History of Patents, Wɪʟsᴏɴ Gᴜɴɴ, https://www.wilsongunn.com/history/history_patents.html (last visited Dec. 24, 2026).
+[^6]: *The History of Patents*, Wɪʟsᴏɴ Gᴜɴɴ, https://www.wilsongunn.com/history/history_patents.html (last visited Dec. 24, 2026).
 [^7]: U.S. Const. art. I, § 8, cl. 8.
-[^8]: Howard J. Bromberg, Patent Law, U.S., History of, in Gʀᴇᴀᴛ Lɪᴠᴇs ꜰʀᴏᴍ Hɪsᴛᴏʀʏ: Iɴᴠᴇɴᴛᴏʀs & Iɴᴠᴇɴᴛɪᴏɴs 1219–21 (Alvin K. Benson ed., 2009).
+[^8]: Howard J. Bromberg, *Patent Law, U.S., History of*, in Gʀᴇᴀᴛ Lɪᴠᴇs ꜰʀᴏᴍ Hɪsᴛᴏʀʏ: Iɴᴠᴇɴᴛᴏʀs & Iɴᴠᴇɴᴛɪᴏɴs 1219–21 (Alvin K. Benson ed., 2009).
 [^9]: Brown v. Duchesne, 60 U.S. (19 How.) 183, 195 (1857).
-[^10]: Path to a Patent, Part VI – Pursuing Patent Protection Abroad, U.S. Pᴀᴛ. & Tʀᴀᴅᴇᴍᴀʀᴋ Oғғ. (June 17, 2026), https://www.uspto.gov/learning-and-resources/uspto-videos/path-patent-part-vi-pursuing-patent-protection-abroad
-[^11]: Henry Hertzfeld, Current and Future Issues in International Space Law, 15 ILSA J. Iɴᴛ’ʟ & Cᴏᴍᴘ. L. 325 (2009).
-[^12]:  Wᴏʀʟᴅ Iɴᴛᴇʟʟ. Pʀᴏᴘ. Oʀɢ., Iɴᴛᴇʟʟᴇᴄᴛᴜᴀʟ Pʀᴏᴘᴇʀᴛʏ ᴀɴᴅ Sᴘᴀᴄᴇ Aᴄᴛɪᴠɪᴛɪᴇs (Apr. 2004), https://www.wipo.int/documents/d/patents/docs-en-topics-outer-space-ip_space_wipo-contribution_oecd_2004.pdf.
-[^13]: 35 U.S.C. § 105.
-[^14]: Treaty on Principles Governing the Activities of States in the Exploration and Use of Outer Space, Including the Moon and Other Celestial Bodies art. VIII, Jan. 27, 1967, 18 U.S.T. 2410, 610 U.N.T.S. 205.
-[^15]: Theodore U. Ro et al., Patent Infringement in Outer Space in Light of 35 U.S.C. § 105: Following the White Rabbit Down the Rabbit Loophole, 17 B.U. J. Sci. & Tech. L. 202 (2011).
+[^10]: *Path to a Patent, Part VI – Pursuing Patent Protection Abroad*, U.S. Pᴀᴛ. & Tʀᴀᴅᴇᴍᴀʀᴋ Oғғ. (June 17, 2026), https://www.uspto.gov/learning-and-resources/uspto-videos/path-patent-part-vi-pursuing-patent-protection-abroad.
+[^11]: Henry Hertzfeld, *Current and Future Issues in International Space Law*, 15 ILSA J. Int’l & Comp. L. 325 (2009).
+[^12]: Wᴏʀʟᴅ Iɴᴛᴇʟʟ. Pʀᴏᴘ. Oʀɢ., Iɴᴛᴇʟʟᴇᴄᴛᴜᴀʟ Pʀᴏᴘᴇʀᴛʏ ᴀɴᴅ Sᴘᴀᴄᴇ Aᴄᴛɪᴠɪᴛɪᴇs (Apr. 2004), https://www.wipo.int/documents/d/patents/docs-en-topics-outer-space-ip_space_wipo-contribution_oecd_2004.pdf.
+[^13]: Treaty on Principles Governing the Activities of States in the Exploration and Use of Outer Space, Including the Moon and Other Celestial Bodies art. VIII, Jan. 27, 1967, 18 U.S.T. 2410, 610 U.N.T.S. 205.
+[^14]: 35 U.S.C. § 105(a).
+[^15]: Theodore U. Ro et al., *Patent Infringement in Outer Space in Light of 35 U.S.C. § 105: Following the White Rabbit Down the Rabbit Loophole*, 17 B.U. J. Sci. & Tech. L. 202 (2011).
 [^16]: Convention on Registration of Objects Launched into Outer Space art. II(2), Jan. 14, 1975, 28 U.S.T. 695, 1023 U.N.T.S. 15.
 [^17]: Ro et al., *supra* note 15.
 [^18]: Smallshaw, *supra* note 4, at 921; Ro et al., *supra* note 15, at 214–15.
-[^19]: Smallshaw, supra note 4, at 921–23.
-[^20]: *Hughes Aircraft Co. v. United States*, 29 Fed. Cl. 197, 239–41 (1993).
+[^19]: Smallshaw, *supra* note 4, at 921–23.
+[^20]: Hughes Aircraft Co. v. United States, 29 Fed. Cl. 197, 239–41 (1993).
+[^21]: 35 U.S.C. § 271(a).
+[^22]: NTP, Inc. v. Rsch. In Motion, Ltd., 418 F.3d 1282, 1317–18 (Fed. Cir. 2005).
+[^23]: Smallshaw, *supra* note 4, at 922–23.
+[^24]: Ro et al., *supra* note 15, nn. 77, 86.
+[^25]: 35 U.S.C. § 271(g).
+[^26]: Syngenta Crop Prot., LLC v. Willowood, LLC, 944 F.3d 1344, 1361–62 (Fed. Cir. 2019).
+[^27]: Toby Hill, *Lost in Space? Why Jurisdiction Matters in Patent Strategy for Space Companies*, Mᴇᴡʙᴜʀɴ Eʟʟɪs (Dec. 10, 2026), https://www.mewburn.com/forward/lost-in-space-why-jurisdiction-matters-in-patent-strategy-for-space-companies.
+[^28]: 35 U.S.C. § 295.
+[^29]: Ro et al., *supra* note 15, pt. IV.
